@@ -27,12 +27,13 @@ const editorTheme = EditorView.theme({
 })
 
 export class SampleEditor {
+  timeout = null
+  view = null
+
   constructor({ code, onChange, parent, tabs }) {
     this.onChange = onChange
     this.root = parent.shadowRoot ?? parent.attachShadow({ mode: 'open' })
     this.tabs = tabs
-    this.timeout = null
-    this.view = null
     this.setValue(code)
   }
 
