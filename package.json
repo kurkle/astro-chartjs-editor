@@ -70,7 +70,7 @@
     "pack:check": "npm pack --dry-run",
     "prefixtures:update": "playwright install chromium",
     "prepare": "git config core.hooksPath .githooks || true",
-    "pretest:browser": "playwright install chromium firefox",
+    "pretest:browser": "node scripts/install-browsers.mjs",
     "pretest:unit": "node -e \"require('node:fs').mkdirSync('coverage/unit',{recursive:true})\"",
     "test": "npm run test:unit && npm run test:browser",
     "test:browser": "vitest run --config vitest.browser.config.js --coverage",
