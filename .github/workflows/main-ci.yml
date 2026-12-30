@@ -49,7 +49,7 @@ jobs:
           registry-url: https://registry.npmjs.org
 
       - name: Install dependencies
-        run: npm clean-install --ignore-scripts
+        run: npm clean-install --ignore-scripts --no-audit --no-fund
 
       - name: Release
         env:
